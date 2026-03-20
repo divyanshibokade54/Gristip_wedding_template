@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wedding of Laura &amp; Javier</title>
+    <meta name="description" content="Wedding of Laura & Javier - May 18, 2026 - Masia Can Cortada, Barcelona">
+    <meta name="author" content="Lovable" />
+    
+    <!-- Fonts: Cormorant Garamond for elegant script, Inter for clean body -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/d77050e3-e1d4-46a4-aa66-f074275bd811/id-preview-3831fd9f--dcf70b70-6fee-4b15-a2ff-1c63ca997f7b.lovable.app-1772669022695.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@Lovable" />
+    <meta name="twitter:image" content="https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/d77050e3-e1d4-46a4-aa66-f074275bd811/id-preview-3831fd9f--dcf70b70-6fee-4b15-a2ff-1c63ca997f7b.lovable.app-1772669022695.png" />
+    <meta property="og:title" content="Wedding of Laura &amp; Javier">
+    <meta name="twitter:title" content="Wedding of Laura &amp; Javier">
+    <meta property="og:description" content="May 18, 2026 - Masia Can Cortada, Barcelona">
+    <meta name="twitter:description" content="May 18, 2026 - Masia Can Cortada, Barcelona">
+    <script type="module" crossorigin src="assets/index-CbUQL3QL.js"></script>
+    <link rel="stylesheet" crossorigin href="assets/index-CxV4unrN.css">
+    
+    <!-- Custom Enhancements: Italic Fonts & Audio -->
+    <style>
+      :root {
+        --premium-gold: #d4af37;
+        --premium-gold-light: #f1e5ac;
+      }
+
+      /* Elegant Italic Styling */
+      h1, h2, h3, .font-display, .font-script {
+        font-style: italic !important;
+        letter-spacing: 0.02em;
+      }
+
+      /* Remove Watermark */
+      img[src*="watermark-logo"], .watermark, .moving-watermark, .tdy-watermark {
+        display: none !important;
+        opacity: 0 !important;
+        pointer-events: none !important;
+      }
+
+      /* Audio Toggle Button - Premium Design */
+      #audio-toggle {
+        position: fixed;
+        bottom: 2rem;
+        right: 2rem;
+        z-index: 9999;
+        width: 50px;
+        height: 50px;
+        background: rgba(255, 255, 255, 0.85);
+        backdrop-filter: blur(10px);
+        border: 1px solid var(--premium-gold);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        color: var(--premium-gold);
+      }
+
+      #audio-toggle:hover {
+        transform: scale(1.1) rotate(5deg);
+        background: white;
+        box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+      }
+
+      #audio-toggle.playing {
+        animation: pulse-gold 2s infinite;
+      }
+
+      @keyframes pulse-gold {
+        0% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.4); }
+        70% { box-shadow: 0 0 0 10px rgba(212, 175, 55, 0); }
+        100% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0); }
+      }
+
+      .music-icon {
+        width: 20px;
+        height: 20px;
+        fill: currentColor;
+      }
+
+      /* Visualizer animation when playing */
+      .visualizer {
+        display: none;
+        gap: 2px;
+        height: 12px;
+        align-items: flex-end;
+      }
+      #audio-toggle.playing .visualizer { display: flex; }
+      #audio-toggle.playing .music-icon-svg { display: none; }
+
+      .bar {
+        width: 2px;
+        background: var(--premium-gold);
+        animation: bar-dance 1s ease-in-out infinite;
+      }
+      .bar:nth-child(2) { animation-delay: 0.2s; height: 10px; }
+      .bar:nth-child(3) { animation-delay: 0.4s; height: 14px; }
+
+      @keyframes bar-dance {
+        0%, 100% { height: 4px; }
+        50% { height: 14px; }
+      }
+    </style>
+
+    
+  </head>
+
+  <body>
+    <div id="root"></div>
+
+    <!-- Audio Player -->
+    <audio id="bg-music" loop>
+      <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+
+    <!-- Music Toggle Button -->
+    <div id="audio-toggle" title="Toggle Music">
+      <svg class="music-icon-svg" viewBox="0 0 24 24" width="24" height="24">
+        <path fill="currentColor" d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z"/>
+      </svg>
+      <div class="visualizer">
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+      </div>
+    </div>
+
+    <script>
+      const audio = document.getElementById('bg-music');
+      const toggle = document.getElementById('audio-toggle');
+      let isPlaying = false;
+
+      // Premium sound helix link is a placeholder. 
+      // User can replace with their own assets/music.mp3
+
+      toggle.addEventListener('click', () => {
+        if (isPlaying) {
+          audio.pause();
+          toggle.classList.remove('playing');
+        } else {
+          audio.play().catch(e => console.log("User interaction required first"));
+          toggle.classList.add('playing');
+        }
+        isPlaying = !isPlaying;
+      });
+
+      // Handle autoplay restrictions - try to play on any first click in document
+      document.addEventListener('click', () => {
+        if (!isPlaying && audio.paused) {
+          // Subtle attempt to start if not already playing
+          // audio.play().then(() => {
+          //   isPlaying = true;
+          //   toggle.classList.add('playing');
+          // }).catch(() => {});
+        }
+      }, { once: true });
+    </script>
+  </body>
+</html>
